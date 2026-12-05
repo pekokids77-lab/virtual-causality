@@ -1,11 +1,12 @@
 # Virtual Causality
 ## A Conceptual Framework for the Real-World Efficacy of Formal Structures
-## 中文名稱：##虛擬因果律
-## Author:## Meridian Lee
-## Status:## Conceptual Framework / Research Draft
-## Version:## 0.1.0
-## License:## CC BY 4.0
-## Scope:## Concept definition and boundary-setting for RFC and SSCM
+
+**中文名稱：** 虛擬因果律  
+**Author:** Meridian Lee  
+**Status:** Conceptual Framework / Research Draft  
+**Version:** 0.1.0  
+**License:** CC BY 4.0  
+**Scope:** Concept definition and boundary-setting for RFC and SSCM  
 
 ---
 
