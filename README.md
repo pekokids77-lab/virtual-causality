@@ -67,7 +67,7 @@ Virtual Causality does not replace physical causality:
 * **Physical layer:** Supplies energy, matter, and the operational capacity for change.
 * **Virtual layer:** Organizes the conditions and pathways through which that capacity is selected, coordinated, and expressed.
 
-$$\text{Formal Structure} \longrightarrow \text{Causal-Topological Organization} \longrightarrow \text{Physical Agents \& Processes} \longrightarrow \text{State Transition}$$
+`Formal Structure` ➔ `Causal-Topological Organization` ➔ `Physical Agents & Processes` ➔ `State Transition`
 
 ### Examples:
 * **Protocols:** A protocol does not propel a vehicle; however, it determines vehicle priority, routing availability, resource allocation, and feasible action sequences.
@@ -156,8 +156,7 @@ Represents the recurring operational cost required to sustain an information-dep
 
 ### 10.3 Jurisprudential Latency ($\tau_{\text{law}}$)
 The temporal delay between a formal event/rule and its realized consequence in the physical system:
-$$\tau_{\text{law}} = t_{\text{recognition}} + t_{\text{interpretation}} + t_{\text{adjudication}} + t_{\text{enforcement}} + t_{\text{adaptation}}$$
-* Serves as an operational speed limit. If $\tau_{\text{law}} > \tau_{\text{system\_response}}$, the formal structure becomes operationally decoupled and ineffective.
+* Serves as an operational speed limit. If $\tau_{\text{law}} > \tau_{\mathrm{sys}}$, the formal structure becomes operationally decoupled and ineffective.
 
 ---
 
