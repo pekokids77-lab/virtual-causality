@@ -87,10 +87,10 @@ A formal structure can reduce the effective degrees of freedom available to a sy
 
 ### Pathway Modulation
 By altering access conditions, incentives, protocols, or constraints, a system modulates pathway impedance:
-* Selected pathways become lower-resistance (geodesic pathways).
-* Competing pathways encounter higher impedance.
+- Selected pathways become lower-resistance (geodesic pathways).
+- Competing pathways encounter higher impedance.
 
-> The objective is often not to maximize force or resource volume, but to configure the topology so that existing resources **naturally converge** toward the intended outcome.
+The objective is often not to maximize force or resource volume, but to configure the topology so that existing resources *naturally converge* toward the intended outcome.
 
 ---
 
@@ -99,13 +99,13 @@ By altering access conditions, incentives, protocols, or constraints, a system m
 The system model builder operates within the causal-topological dimension to design the structural conditions under which physical components interact.
 
 ### Core Operations:
-1. **System Boundaries:** Defining operational boundaries and interfaces.
-2. **State Spaces:** Establishing admissible states and transitions.
-3. **Composition:** Composing agents, resources, protocols, and institutions.
-4. **Cross-Domain Mapping:** Mapping structural relations across heterogeneous domains.
-5. **Constraint Design:** Engineering constraints that channel flows and behaviors.
-6. **Robustness:** Identifying failure pathways and constructing compensatory structures.
-7. **Implementation:** Translating abstract models into realizable system arrangements.
+1. *System Boundaries:* Defining operational boundaries and interfaces.
+2. *State Spaces:* Establishing admissible states and transitions.
+3. *Composition:* Composing agents, resources, protocols, and institutions.
+4. *Cross-Domain Mapping:* Mapping structural relations across heterogeneous domains.
+5. *Constraint Design:* Engineering constraints that channel flows and behaviors.
+6. *Robustness:* Identifying failure pathways and constructing compensatory structures.
+7. *Implementation:* Translating abstract models into realizable system arrangements.
 
 ---
 
@@ -159,9 +159,12 @@ Represents the recurring operational cost required to sustain an information-dep
 * **Thermodynamic Grounding:** Extends Landauer’s principle from erasure cost to the continuous physical/informational expenditure needed to preserve abstract constraints against decay.
 
 ### 10.3 Jurisprudential Latency ($\tau_{\text{law}}$)
-The temporal delay between a formal event/rule and its realized consequence in the physical system:
-* Serves as an operational speed limit. If $\tau_{\text{law}} > \tau_{\mathrm{sys}}$, the formal structure becomes operationally decoupled and ineffective.
 
+The temporal delay between a formal event/rule and its realized consequence in the physical system:
+
+$$\tau_{\text{law}} = t_{\text{recognition}} + t_{\text{interpretation}} + t_{\text{adjudication}} + t_{\text{enforcement}} + t_{\text{adaptation}}$$
+
+- Serves as an operational speed limit. If $\tau_{\text{law}} > \tau_{\mathrm{sys}}$, the formal structure becomes operationally decoupled and ineffective.
 ---
 
 ## 11. Foundational Research Direction
