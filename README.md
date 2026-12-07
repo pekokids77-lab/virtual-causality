@@ -94,6 +94,109 @@ By altering access conditions, incentives, protocols, or constraints, a system m
 
 ---
 
+### Core Operations:
+1. **System Boundaries:** Defining operational boundaries and interfaces.
+2. **State Spaces:** Establishing admissible states and transitions.
+3. **Composition:** Composing agents, resources, protocols, and institutions.
+4. **Cross-Domain Mapping:** Mapping structural relations across heterogeneous domains.
+5. **Constraint Design:** Engineering constraints that channel flows and behaviors.
+6. **Robustness:** Identifying failure pathways and constructing compensatory structures.
+7. **Implementation:** Translating abstract models into realizable system arrangements.
+
+---
+
+## 7. Architecture: RFC Boundary
+
+**RFC** defines the boundary and constraint framework governing operations within the dimension:
+
+$$\begin{matrix}
+\textbf{Virtual Causality} & \longrightarrow & \text{Causal-topological dimension of formal operation} \\
+\downarrow & & \\
+\textbf{RFC} & \longrightarrow & \text{Boundary conditions, invariants, and cross-scale constraints} \\
+\downarrow & & \\
+\textbf{System Model Construction} & \longrightarrow & \text{Composing and reorganizing structures within defined boundaries}
+\end{matrix}$$
+
+RFC establishes the structural conditions that make cross-scale structural operation coherent.
+
+---
+
+## 8. SSCM: Concrete Model Implementation
+
+**SSCM** is a concrete instance of system model construction within this dimension:
+
+$$\text{Virtual Causality} \longrightarrow \text{RFC Boundary} \longrightarrow \text{System Model Construction} \longrightarrow \mathbf{SSCM}$$
+
+* Applies structural organization to cognitive systems (arranging cognitive processes, constraints, transitions, and compensatory mechanisms).
+* SSCM does not exhaust or define the entirety of Virtual Causality; it represents an evolving implementation within it.
+
+---
+
+## 9. Origins of Virtual Causal Structures
+
+| Origin Type | Description | Typical Examples |
+| :--- | :--- | :--- |
+| **Constructive** | Deliberately designed to produce target pathway organization. | Protocols, institutional rules, engineered incentives. |
+| **Discovery-Based** | Identified through observing pre-existing regularities prior to formalization. | Emergent coordination patterns, informal social customs. |
+| **Hybrid / Embedded** | Emerges via iterative feedback between practice and environment. | Adaptive practices stabilized over time and later codified. |
+
+---
+
+## 10. Candidate Operators
+
+### 10.1 Incentive Transduction Tensor ($\mathcal{T}$)
+Describes the structural transformation from formal incentives into behavioral changes across agents:
+$$\mathcal{T} : \text{Incentive Configuration} \longrightarrow \text{System Behavior}$$
+* Maps incentive conditions $\to$ agent response profiles $\to$ action selection shifts $\to$ aggregate system dynamics.
+
+### 10.2 Maintenance Entropy ($\dot{S}_{\text{maint}}$)
+Represents the recurring operational cost required to sustain an information-dependent formal structure:
+* **Cost Drivers:** Information processing, monitoring, verification, coordination, enforcement, and behavioral alignment.
+* **Thermodynamic Grounding:** Extends Landauer’s principle from erasure cost to the continuous physical/informational expenditure needed to preserve abstract constraints against decay.
+
+### 10.3 Jurisprudential Latency ($\tau_{\text{law}}$)
+The temporal delay between a formal event/rule and its realized consequence in the physical system:
+$$\tau_{\text{law}} = t_{\text{recognition}} + t_{\text{interpretation}} + t_{\text{adjudication}} + t_{\text{enforcement}} + t_{\text{adaptation}}$$
+* Serves as an operational speed limit. If $\tau_{\text{law}} > \tau_{\text{system\_response}}$, the formal structure becomes operationally decoupled and ineffective.
+
+---
+
+## 11. Foundational Research Direction
+
+> **Core Inquiry:** Can a system construct and operate a stable causal structure before its underlying regularities are fully understood?
+
+This outlines a fundamental distinction across three phases of system inquiry:
+1. **Constructing** a functional structure.
+2. **Discovering** the regularities that support it.
+3. **Formally describing** the causal topology through which it operates.
+
+---
+
+## 12. Ontological Position
+
+Virtual Causality rejects the view that formal relations are merely passive descriptions:
+* Formal structures constitute the **active organization** through which physical events are selected, constrained, and produced.
+* Causal organization is recognized as an autonomous domain of system construction.
+
+---
+
+## 13. Definition Priority and Attribution
+
+This document establishes **Meridian Lee**’s formulation of Virtual Causality as a causal-topological dimension for system model construction, alongside its formal relationship to RFC and SSCM.
+
+* **Priority Claim:** The author claims definition priority for this conceptual architecture as recorded in the Git version history of this repository.
+* **Objective:** To provide a versioned, immutable reference point for subsequent theoretical extensions, implementations, and critical evaluations.
+
+---
+
+## 14. Summary
+
+* **Virtual Causality:** The causal-topological dimension where formal structures reorganize causal possibilities.
+* **RFC:** The governing framework setting boundaries and invariants.
+* **Model Builder:** Operates by constraining and redirecting physical flows through formal architecture.
+* **Core Principle:** Organization of causal topology rather than injection of physical force.
+
+
 ## 6. The Operational Role of the System Model Builder
 
 The system model builder operates within the causal-topological dimension to design the structural conditions under which physical components interact.
