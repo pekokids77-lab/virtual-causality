@@ -1,178 +1,185 @@
-# Virtual Causality
-## A Conceptual Framework for the Real-World Efficacy of Formal Structures
+Virtual Causality
+A Causal-Topological Dimension for System Model Construction
+Author: Meridian Lee
+Version: 0.2.0
+Status: Foundational Concept
+Framework: RFC — Relational / Reference Framework
+License: CC BY 4.0
 
-**中文名稱：** 虛擬因果律  
-**Author:** Meridian Lee  
-**Status:** Conceptual Framework / Research Draft  
-**Version:** 0.1.0  
-**License:** CC BY 4.0  
-**Scope:** Concept definition and boundary-setting for RFC and SSCM  
+1. Core Thesis
+Virtual Causality is a causal-topological dimension in which formal structures organize, constrain, and reconfigure the causal pathways of systems.
+It is not merely a mechanism through which rules influence physical behavior. It is a structural dimension of operation: a space in which relations, constraints, protocols, incentives, and formal agreements can alter the organization of causal possibilities.
+Within this dimension, a system model builder operates on the structure of causality itself—not by creating energy or matter, but by changing how existing resources, agents, and processes can interact, transition, and produce outcomes.
+The central proposition is:
+Formal structures can reorganize the topology of causal possibility, thereby changing the pathways through which physical systems produce outcomes.
+Virtual Causality provides the conceptual dimension for this operation. RFC defines its structural boundaries. System models are constructed within it.
 
----
+2. Definition
+Virtual Causality is a causal-topological dimension constituted by formal structures that organize the feasible states, transition relations, and causal pathways of a system.
+Its operation includes:
+Defining which states and transitions are admissible.
+Restricting or expanding degrees of freedom.
+Changing the accessibility and relative cost of causal pathways.
+Establishing relations between agents, resources, protocols, and institutions.
+Redirecting physical flows through structural constraints.
+Reconfiguring system behavior without directly supplying the physical energy required for that behavior.
+The defining operation of Virtual Causality is therefore not force production, but causal organization.
+Formal structures become operational when they are embodied through agents, institutions, machines, processes, or other realizable interfaces.
 
-## 1. Abstract
-Virtual Causality describes how human-constructed or human-discovered formal structures can acquire real-world causal efficacy through rules, information, institutions, and agents capable of physical implementation.
-A formal structure does not need to act as a direct physical force to influence physical outcomes. It can alter the feasible actions, decision conditions, resource allocation, incentives, and state-transition pathways of a physical system.
-This framework distinguishes the formal structure from the physical agents and processes through which its effects are realized. It provides a conceptual boundary for studying how abstract structures become operationally effective across different scales and domains.
-This document establishes a working definition and research boundary. It does not claim that formal structures violate physical laws or independently generate physical energy.
+3. Causal Topology
+A system can be represented as a state space with transitions between possible states.
+Virtual Causality operates on the organization of this state space.
+A formal structure may:
+Remove or restrict certain transitions.
+Make previously inaccessible transitions feasible.
+Alter the resistance, cost, or latency of a pathway.
+Connect previously independent agents or processes.
+Stabilize a preferred sequence of coordinated actions.
+The resulting system may retain the same physical resources while exhibiting a substantially different outcome structure.
+This is the basis of causal-topological reconfiguration.
+The term dimension refers to a distinct domain of structural operation. It does not require Virtual Causality to be an additional spatial coordinate. Its significance lies in the ability to operate on the organization of causal relations.
 
----
-
-## 2. Core Definition
-Virtual Causality is the causal efficacy acquired by a formal structure when that structure, through rules, information, institutions, or physically capable agents, constrains or redirects the feasible states, behavioral choices, or state transitions of a physical system.
-A virtual causal structure may influence a physical system by:
-changing which actions are permitted, feasible, or costly;
-modifying information available to agents;
-altering incentives, penalties, or expected outcomes;
-coordinating multiple agents toward a shared state transition;
-reducing, redirecting, or selectively restricting available pathways.
-The formal structure is not itself assumed to be a physical energy source. Its effects are realized through physical implementation.
-
----
-
-## 3. Fundamental Distinction
+4. Physical Causality and Virtual Causality
 Virtual Causality does not replace physical causality.
-It describes how formal structures organize the conditions under which physical causes are selected, coordinated, constrained, or realized.
-For example, a contract does not directly exert mechanical force. However, it can alter the decisions of people and organizations, change resource allocation, and coordinate subsequent physical actions. The resulting effects are physically real, even though the contract's operative structure is formal and institutional.
-The causal pathway can be represented conceptually as:
-Formal Structure → Agent / Institution → Physical Action → Real-World State Change
-This representation is a conceptual sequence, not a claim that every implementation follows a single linear chain.
+Physical systems provide energy, matter, and operational capacity. Virtual structures organize the conditions under which these capacities are selected, coordinated, and directed.
+The relationship can be expressed as:
+Formal Structure → Causal-Topological Organization → Physical Agents and Processes → State Transition
+The physical layer supplies the capacity for change.
+The virtual layer organizes the pathways through which that capacity is expressed.
+A protocol does not propel a vehicle. It can, however, determine which vehicle receives priority, which route is available, how resources are allocated, and which sequence of actions becomes possible.
+A legal structure does not directly generate electricity. It can determine ownership, access, investment, dispatch, and coordination, thereby reorganizing the physical system that produces and distributes electricity.
+The distinction is not between real and unreal causality. It is between physical capacity and structural organization of that capacity.
 
----
+5. Phase Space Truncation and Pathway Modulation
+One of the principal operations within Virtual Causality is Phase Space Truncation.
+A formal structure can reduce the effective degrees of freedom available to a system by excluding states, transitions, or combinations of actions.
+This reduction can produce a more directed system:
+Fewer admissible pathways.
+Lower coordination overhead.
+Reduced ambiguity in action selection.
+More predictable transitions.
+Greater concentration of resources along selected routes.
+Virtual Causality can also modulate pathway impedance.
+By altering access conditions, incentives, protocols, or constraints, a system can make selected pathways easier to traverse while making competing pathways more difficult.
+The design objective is not necessarily to maximize force or resource quantity. It may instead be to organize the system so that existing resources naturally converge toward a desired outcome.
+This operation is analogous to establishing a low-resistance route or a geodesic pathway within a constrained system.
 
-## 4. Working Mechanism
-A virtual causal structure may operate by modifying the feasible behavior of a system rather than supplying its primary driving force.
-## 4.1 Physical Layer
-The physical layer provides energy, material, and implementation capacity. Examples include:
-human action and biological drives;
-thermodynamic energy;
-electrical power and computation;
-capital, equipment, and material resources.
-## 4.2 Formal Layer
-The formal layer specifies constraints, rules, information conditions, incentives, and coordination structures.
-Examples include:
-legal rules and enforcement;
-contracts and institutional procedures;
-information asymmetry and disclosure rules;
-software protocols and smart contracts;
-pricing, penalties, and economic incentives.
-## 4.3 Realization Layer
-The realization layer consists of agents, institutions, machines, and processes that translate formal conditions into physical actions.
-The formal structure acquires causal efficacy only insofar as a realization pathway exists.
+6. The Operational Role of the System Model Builder
+The system model builder operates within the causal-topological dimension of Virtual Causality.
+The work is to construct formal structures that reorganize the causal possibilities of a target system.
+Core operations include:
+Defining system boundaries and interfaces.
+Establishing admissible states and transitions.
+Composing agents, resources, protocols, and institutions.
+Mapping structural relations across different domains.
+Designing constraints that redirect flows and behavior.
+Identifying failure pathways and constructing compensatory structures.
+Translating abstract models into realizable system arrangements.
+The model builder does not need to control every physical component directly.
+Instead, the model builder designs the structural conditions under which those components interact.
+This is the distinction between operating a system through direct execution and operating on the system through causal-topological construction.
 
----
+7. RFC: The Boundary of Virtual Causality
+RFC defines the structural boundary within which Virtual Causality is operated.
+Virtual Causality establishes the causal-topological dimension.
+RFC defines its boundary conditions, invariants, and cross-scale constraints.
+The relationship is:
+Virtual Causality
+The causal-topological dimension of formal structural operation.
+RFC
+The boundary and constraint framework governing operations within that dimension.
+System Model Construction
+The act of composing and reorganizing structures within the defined boundary.
+RFC is therefore not merely a theory used to explain selected system models. It establishes the structural conditions under which models can be constructed, related, constrained, and transformed across scales.
+The boundary is not intended to eliminate creative construction. It defines the conditions that make structural operation coherent.
 
-## 5. Candidate Formal Operators
-The following operators are proposed as candidate tools for later formalization. They are not yet asserted to be universal or mathematically complete.
-## 5.1 Incentive Transduction Tensor
-Symbol: 𝒯
-The Incentive Transduction Tensor represents the interface through which formal conditions are translated into changes in agent behavior, resource allocation, or system-level action.
-Its eventual formal definition must specify its domain, codomain, state variables, and whether it is a tensor in the strict mathematical sense or a more general mapping.
-## 5.2 Maintenance Entropy / Maintenance Cost
-Candidate notation: Ṡ_maint
-Maintaining a virtual constraint may require ongoing physical resources, such as computation, monitoring, enforcement, communication, and institutional operation.
-The term Maintenance Entropy is currently a conceptual label. It should not be treated as equivalent to thermodynamic entropy or as a direct consequence of Landauer's principle without a precise physical model.
-A later version may distinguish:
-maintenance energy;
-information-processing cost;
-enforcement and coordination cost;
-thermodynamic entropy production.
-## 5.3 Jurisprudential Latency
-Symbol: τ_law
-Jurisprudential Latency denotes the delay between a rule-relevant event and its recognition, adjudication, enforcement, or effective behavioral consequence.
-It is a temporal limitation on institutional realization, not a replacement for the speed of light or a new physical propagation limit.
-The term may later be generalized to Formal Enforcement Latency when applied beyond legal systems.
+8. SSCM: A Model Constructed Within the Dimension
+SSCM is a concrete system model constructed within the operational dimension of Virtual Causality.
+It applies structural organization to cognitive systems, including the arrangement of cognitive processes, constraints, state transitions, and compensatory mechanisms.
+SSCM does not define the entirety of Virtual Causality.
+It is one instance of system model construction within the dimension established by Virtual Causality and bounded by RFC.
+The conceptual relationship is:
+Virtual Causality → RFC Boundary → System Model Construction → SSCM
+This relationship allows SSCM to evolve without requiring the entire causal-topological dimension to be redefined.
 
----
+9. Origins of Virtual Causal Structures
+Virtual causal structures may emerge through three broad origins.
+9.1 Constructive Origin
+A structure is deliberately designed to produce a desired organization of causal pathways.
+Examples include protocols, institutional arrangements, engineered incentives, and system architectures.
+9.2 Discovery-Based Origin
+A structure is identified through observation of an existing regularity.
+The structure may have operated before its underlying causal organization was understood or formally described.
+9.3 Hybrid or Embedded Origin
+A structure emerges through interaction between deliberate construction and environmental regularities.
+It may begin as an adaptive practice, become stabilized through repeated use, and later be formalized as a protocol or institution.
+These origins describe how virtual causal structures arise. They do not change their operational role within the causal-topological dimension.
 
-## 6. Phase-Space Interpretation
-A useful candidate interpretation is that virtual causal structures modify the accessible or preferred pathways of a system's state space.
-This may be described using concepts such as:
-feasible-state restriction;
-transition-path selection;
-constraint-induced reduction of behavioral options;
-cost-weighted pathway selection;
-irreversible institutional or operational commitment.
-The phrase Phase Space Truncation may be used for a specific mechanism in which constraints remove or render inaccessible portions of a system's state space.
-However, not every virtual causal structure literally eliminates degrees of freedom. Some structures merely change probabilities, costs, incentives, or transition rates.
-Likewise, impedance modulation and geodesic selection are candidate modeling metaphors or formal mechanisms, not universal properties of Virtual Causality.
+10. Candidate Operators
+The following operators are proposed as tools for describing and analyzing operations within Virtual Causality.
+10.1 Incentive Transduction Tensor — 𝒯
+The Incentive Transduction Tensor describes how formal incentives are translated into behavioral or operational changes across agents and system components.
+It concerns the mapping between:
+Formal incentive conditions.
+Agent-specific response characteristics.
+Resulting changes in action selection.
+Aggregate system-level effects.
+The tensor represents the structural transformation from incentive configuration to system behavior.
+10.2 Maintenance Entropy — Ṡ_maint
+Maintenance Entropy describes the recurring cost required to preserve the operation of a virtual causal structure.
+This includes the ongoing costs of:
+Information processing.
+Monitoring and verification.
+Coordination.
+Enforcement.
+Updating and repair.
+Maintaining alignment between formal rules and actual system behavior.
+Landauer's principle provides a physical anchor for the cost of information erasure. Maintenance Entropy extends the conceptual analysis toward the recurring operational cost of sustaining information-dependent structures.
+A virtual causal structure is not costless merely because its defining rules are abstract.
+Its continued operation requires physical and informational maintenance.
+10.3 Jurisprudential Latency — τ_law
+Jurisprudential Latency describes the delay between a formal rule or event and its effective consequence within a system.
+It may include the time required for:
+Recognition.
+Interpretation.
+Adjudication.
+Authorization.
+Enforcement.
+Behavioral adaptation.
+This latency represents an operational speed limit for formal causality.
+A structure may be logically valid yet operationally ineffective when its latency exceeds the response time required by the system.
 
----
+11. Foundational Research Direction
+Virtual Causality raises a foundational question:
+Can a system construct and operate a stable causal structure before its underlying regularities are fully understood?
+A structure may be discovered through repeated interaction, constructed through deliberate design, or formed through a combination of both.
+Its operation may precede a complete explanation of why it works.
+This creates a distinction between:
+Constructing a functional structure.
+Discovering the regularities that support it.
+Formally describing the causal topology through which it operates.
+Virtual Causality provides a conceptual space for examining these activities as related forms of causal-topological operation.
 
-## 7. Three Origins of Formal Structure
-Virtual causal structures may arise through three distinct routes.
-7.1 Constructive
-Humans deliberately create rules, institutions, protocols, or contracts. Their effects emerge through collective action and physical implementation.
-7.2 Discovery-Based
-Humans identify a stable regularity or relationship that was not created by the act of recognition itself.
-7.3 Hybrid / Embedded
-Humans construct a surface-level form while unknowingly employing a deeper structural regularity that contributes to its stability or effectiveness.
-These categories describe possible origins. They do not imply that every structure can be assigned uniquely to one category.
+12. Ontological Position
+Virtual Causality treats formal relations as more than passive descriptions of physical events.
+Formal structures can constitute the organization through which events are selected, coordinated, constrained, and produced.
+Their causal significance arises through their operational embodiment, but their defining contribution is structural: they organize the possibilities available to a system.
+The ontology proposed here is therefore one in which causal organization is itself a domain of system construction.
+Virtual Causality names this domain.
+RFC defines its boundary.
+System models are constructed within it.
 
----
+13. Definition Priority and Attribution
+This document establishes Meridian Lee's formulation of Virtual Causality as a causal-topological dimension for system model construction, together with its conceptual relationship to RFC and SSCM.
+The author claims definition priority for this formulation and its associated conceptual architecture, as documented by the public version history of this repository.
+This claim concerns the formulation presented here: its definition, structural positioning, and framework relationship.
+The purpose of publication is to establish a stable reference for subsequent development, discussion, implementation, and revision.
 
-## 8. Research Question
-Can humans, before understanding the objective basis of a structure, unintentionally create or use a formal arrangement that possesses stable causal efficacy through cognition, culture, institutions, or repeated practice?
-A related question is whether similar relational configurations recur across different domains and whether their apparent similarity can be formalized through structural mappings.
-The research target is not the number of components in a configuration by itself, but the relationship between configuration, constraints, stability, and realized effects.
+14. Summary
+Virtual Causality is the causal-topological dimension in which formal structures reorganize the causal possibilities of systems.
+RFC defines the boundaries and cross-scale constraints of this dimension.
+The system model builder operates within it by constructing formal structures that constrain, redirect, and coordinate physical processes.
+SSCM is one concrete model constructed within this space.
+The central operation is not the creation of physical force, but the reorganization of causal pathways through formal structure.
 
----
-
-## 9. Boundary with RFC
-Virtual Causality is intended to provide a conceptual domain in which RFC can investigate cross-scale constraints and structural effectiveness.
-A proposed boundary is:
-Virtual Causality concerns how formal structures acquire causal efficacy through physical realization. RFC concerns the constraints, boundaries, and cross-scale conditions under which such structures remain effective, transform, or fail.
-RFC need not explain every possible formal structure. Its role is to identify conditions and invariants relevant to the structures and transformations within its declared scope.
-This boundary is provisional and should be refined alongside RFC's formal definitions.
-
----
-
-## 10. Boundary with SSCM
-SSCM is treated as a specific cognitive-system model rather than as the definition of Virtual Causality itself.
-A possible relationship is:
-Virtual Causality: conceptual account of formal structures acquiring real-world efficacy;
-RFC: cross-scale boundary and constraint framework;
-SSCM: a particular model of cognitive organization and state transformation.
-This relationship is a research orientation, not a completed derivation. SSCM's validity and mechanisms must be evaluated at the level of its own model and implementation.
-
----
-
-## 11. Definition Priority and Attribution
-This document records the author's proposed use of the term Virtual Causality and the specific definition presented here.
-The author intends to establish a clear, citable reference for this terminology and its conceptual boundaries through public version history.
-This statement concerns attribution and the documented development of this particular definition. It does not claim exclusive ownership of all prior or future ideas concerning institutional causation, social rules, constraints, information, or the physical realization of abstract structures.
-Readers are encouraged to cite this document when using or discussing the definition presented here, while also acknowledging relevant prior work where applicable.
-Suggested citation:
-Lee, Meridian. Virtual Causality: A Conceptual Framework for the Real-World Efficacy of Formal Structures. Version 0.1.0, 2026.
-
----
-
-## 12. Current Limitations
-Version 0.1.0 is a conceptual boundary document.
-It does not yet establish:
-a complete mathematical formalization;
-a universal operator algebra;
-empirical validation across all proposed domains;
-a proof that every formal structure has causal efficacy;
-equivalence between institutional constraints and physical constraints;
-a direct physical interpretation for every proposed metaphor.
-The terms tensor, entropy, impedance, geodesic, and phase-space truncation require domain-specific definitions before they can be used as strict mathematical or physical claims.
-
----
-
-## 13. Development Direction
-Future revisions may address:
-A precise formal definition of the structure-to-agent interface.
-A taxonomy of physical realization pathways.
-Conditions for causal efficacy, persistence, and failure.
-Formal distinctions between constraint, incentive, information, and enforcement.
-Cross-scale mappings relevant to RFC.
-The relationship between Virtual Causality and specific cognitive models such as SSCM.
-
----
-
-## 14. Summary
-Virtual Causality studies how formal structures can become causally effective in the physical world without being treated as independent physical energy sources.
-Its central concern is the relationship between formal structure, physical realization, and real-world state change.
-The framework is proposed as a conceptual foundation for defining the boundaries of RFC and clarifying the position of SSCM within a broader research program.
 
