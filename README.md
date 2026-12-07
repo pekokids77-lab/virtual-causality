@@ -94,6 +94,10 @@ By altering access conditions, incentives, protocols, or constraints, a system m
 
 ---
 
+## 6. The Operational Role of the System Model Builder
+
+The system model builder operates within the causal-topological dimension to design the structural conditions under which physical components interact.
+
 ### Core Operations:
 1. **System Boundaries:** Defining operational boundaries and interfaces.
 2. **State Spaces:** Establishing admissible states and transitions.
@@ -194,8 +198,3 @@ This document establishes **Meridian Lee**’s formulation of Virtual Causality 
 * **RFC:** The governing framework setting boundaries and invariants.
 * **Model Builder:** Operates by constraining and redirecting physical flows through formal architecture.
 * **Core Principle:** Organization of causal topology rather than injection of physical force.
-
-
-## 6. The Operational Role of the System Model Builder
-
-The system model builder operates within the causal-topological dimension to design the structural conditions under which physical components interact.
